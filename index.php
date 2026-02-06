@@ -1,6 +1,8 @@
 <?php require_once 'includes/header.php'; ?>
 
+
 <section class="hero">
+    <link rel="stylesheet" href="/assets/css/style.css">
     <div class="hero-overlay"></div>
     <div class="container hero-content">
         <h1 class="hero-title">Arte na <span class="text-red">Pele</span></h1>
